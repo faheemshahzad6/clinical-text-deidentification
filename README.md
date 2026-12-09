@@ -1,5 +1,7 @@
 # Clinical text de-identification
 
+Built and measured by [Coreferent](https://www.coreferent.com): how many planted identifiers rules, Presidio and a small fine-tuned model find in synthetic clinical notes. Write-up: [coreferent.com/work/clinical-text-deidentification](https://www.coreferent.com/work/clinical-text-deidentification). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository finds personal health information in clinical notes, such as names, dates, record numbers, phone numbers and addresses, and replaces it with realistic stand-ins, on one machine with no network calls. It is measured on synthetic notes only; no real patient data is used. On 1,000 held-out synthetic notes holding 18,413 planted identifiers, written in sentences and with names and places that training never saw, fixed-shape rules plus a small fine-tuned model (ModernBERT-base) caught 99.98% of the identifiers and missed 3, while replacing 0.57% of ordinary words by mistake. Presidio in its default setup, the baseline, caught 72.11% and missed 5,135. The ready-made GLiNER PII model with the same rules caught 87.20%. The fine-tuned model learned from the same generator that wrote the test notes, so these figures show how much training on marked notes of the same kind helps, not what any of these systems would score on a hospital's real notes.
 
 The public description of this build is at https://www.coreferent.com/work/clinical-text-deidentification.
