@@ -1,0 +1,84 @@
+{
+  "system": "rules_fixed_shape_plus_model",
+  "note_id": "test-00000",
+  "input": "Case review: Cesarotti, Martyn (MRN 1835 6162), insured under O205230544.\n\nMartyn's sister Nakip is the main carer and can be phoned on +1 542 752 0153. Daughter Nakip phoned from Bjert on +1 542 752 0153 at 14:00. Dr Michielsen will see Martyn again in the Bjert clinic. Contact number for Martyn: +1 542 752 0153; alternative: +49 944 2854440. Allergies: penicillin (rash). Gram stain showed gram-positive cocci in clusters. Admitted to St Don's Infirmary on 1/9/2026 and discharged on 14/09/26.\n\nSigned: Dr Michielsen",
+  "found": [
+    {
+      "text": "Cesarotti, Martyn",
+      "type": "NAME"
+    },
+    {
+      "text": "1835 6162",
+      "type": "ID"
+    },
+    {
+      "text": "O205230544",
+      "type": "ID"
+    },
+    {
+      "text": "Martyn",
+      "type": "NAME"
+    },
+    {
+      "text": "Nakip",
+      "type": "NAME"
+    },
+    {
+      "text": "+1 542 752 0153",
+      "type": "PHONE"
+    },
+    {
+      "text": "Nakip",
+      "type": "NAME"
+    },
+    {
+      "text": "Bjert",
+      "type": "CITY"
+    },
+    {
+      "text": "+1 542 752 0153",
+      "type": "PHONE"
+    },
+    {
+      "text": "Michielsen",
+      "type": "NAME"
+    },
+    {
+      "text": "Martyn",
+      "type": "NAME"
+    },
+    {
+      "text": "Bjert",
+      "type": "HOSPITAL"
+    },
+    {
+      "text": "Martyn",
+      "type": "NAME"
+    },
+    {
+      "text": "+1 542 752 0153",
+      "type": "PHONE"
+    },
+    {
+      "text": "+49 944 2854440",
+      "type": "PHONE"
+    },
+    {
+      "text": "St Don's Infirmary",
+      "type": "HOSPITAL"
+    },
+    {
+      "text": "1/9/2026",
+      "type": "DATE"
+    },
+    {
+      "text": "14/09/26",
+      "type": "DATE"
+    },
+    {
+      "text": "Michielsen",
+      "type": "NAME"
+    }
+  ],
+  "output": "Case review: Marín, Timo (MRN 2876 6406), insured under I604067912.\n\nJoubert's sister Zara is the main carer and can be phoned on +5 577 410 9167. Daughter Zara phoned from Waalre on +5 577 410 9167 at 14:00. Dr Surian will see Joubert again in the Euskirchen clinic. Contact number for Joubert: +5 577 410 9167; alternative: +36 216 8238298. Allergies: penicillin (rash). Gram stain showed gram-positive cocci in clusters. Admitted to St Don's Akçayburgh on 4/6/2026 and discharged on 17/06/26.\n\nSigned: Dr Surian"
+}

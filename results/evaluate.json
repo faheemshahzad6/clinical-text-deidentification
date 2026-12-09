@@ -1,0 +1,3248 @@
+{
+  "threshold_rule": "highest F2 (recall weighted four times precision) on dev, of fixed-shape rules plus that model",
+  "model_threshold": 0.9,
+  "gliner_threshold": 0.1,
+  "dev_sweep_model": [
+    {
+      "threshold": 0.01,
+      "alone": {
+        "recall": 0.9988931931377975,
+        "precision": 0.9274291497975709,
+        "f2": 0.9837326787619902,
+        "missed": 10,
+        "over_redaction_rate": 0.03879571630632451
+      },
+      "with_fixed_shape_rules": {
+        "recall": 1.0,
+        "precision": 0.928141912206855,
+        "f2": 0.984751818297818,
+        "missed": 0,
+        "over_redaction_rate": 0.03879571630632451
+      }
+    },
+    {
+      "threshold": 0.02,
+      "alone": {
+        "recall": 0.9986718317653569,
+        "precision": 0.9308208045509956,
+        "f2": 0.984321650766542,
+        "missed": 12,
+        "over_redaction_rate": 0.03731393547518017
+      },
+      "with_fixed_shape_rules": {
+        "recall": 1.0,
+        "precision": 0.9315027157513579,
+        "f2": 0.9855063210317969,
+        "missed": 0,
+        "over_redaction_rate": 0.03731393547518017
+      }
+    },
+    {
+      "threshold": 0.03,
+      "alone": {
+        "recall": 0.9984504703929165,
+        "precision": 0.9328988901333877,
+        "f2": 0.9846133944496394,
+        "missed": 14,
+        "over_redaction_rate": 0.03606789250353607
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9335618509930437,
+        "f2": 0.9858804025824959,
+        "missed": 1,
+        "over_redaction_rate": 0.03606789250353607
+      }
+    },
+    {
+      "threshold": 0.05,
+      "alone": {
+        "recall": 0.9981184283342557,
+        "precision": 0.9348979591836735,
+        "f2": 0.9847994384052218,
+        "missed": 17,
+        "over_redaction_rate": 0.03502391055432074
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9355425338452212,
+        "f2": 0.9863214456637585,
+        "missed": 1,
+        "over_redaction_rate": 0.03502391055432074
+      }
+    },
+    {
+      "threshold": 0.1,
+      "alone": {
+        "recall": 0.9981184283342557,
+        "precision": 0.9378646739686765,
+        "f2": 0.9854561678769888,
+        "missed": 17,
+        "over_redaction_rate": 0.03364316023439078
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9384818080470254,
+        "f2": 0.9869732309506583,
+        "missed": 1,
+        "over_redaction_rate": 0.03364316023439078
+      }
+    },
+    {
+      "threshold": 0.15,
+      "alone": {
+        "recall": 0.9981184283342557,
+        "precision": 0.9399815327793167,
+        "f2": 0.9859227655794248,
+        "missed": 17,
+        "over_redaction_rate": 0.032430794099818146
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9405789740985272,
+        "f2": 0.9874363110918883,
+        "missed": 1,
+        "over_redaction_rate": 0.032430794099818146
+      }
+    },
+    {
+      "threshold": 0.2,
+      "alone": {
+        "recall": 0.9981184283342557,
+        "precision": 0.9420111042566317,
+        "f2": 0.9863685666649448,
+        "missed": 17,
+        "over_redaction_rate": 0.0314878426618172
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9425895765472313,
+        "f2": 0.9878787476852974,
+        "missed": 1,
+        "over_redaction_rate": 0.0314878426618172
+      }
+    },
+    {
+      "threshold": 0.3,
+      "alone": {
+        "recall": 0.9981184283342557,
+        "precision": 0.9467810271778444,
+        "f2": 0.9874103386689327,
+        "missed": 17,
+        "over_redaction_rate": 0.02966929345995824
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9473145780051151,
+        "f2": 0.9889126432229713,
+        "missed": 1,
+        "over_redaction_rate": 0.02966929345995824
+      }
+    },
+    {
+      "threshold": 0.4,
+      "alone": {
+        "recall": 0.9981184283342557,
+        "precision": 0.9493316754740442,
+        "f2": 0.9879640097628921,
+        "missed": 17,
+        "over_redaction_rate": 0.0284569273253856
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9498410093342907,
+        "f2": 0.9894621201477166,
+        "missed": 1,
+        "over_redaction_rate": 0.0284569273253856
+      }
+    },
+    {
+      "threshold": 0.5,
+      "alone": {
+        "recall": 0.9981184283342557,
+        "precision": 0.9524948024948025,
+        "f2": 0.9886473682303768,
+        "missed": 17,
+        "over_redaction_rate": 0.027210884353741496
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9529738629347603,
+        "f2": 0.9901402831502506,
+        "missed": 1,
+        "over_redaction_rate": 0.027210884353741496
+      }
+    },
+    {
+      "threshold": 0.6,
+      "alone": {
+        "recall": 0.9978970669618151,
+        "precision": 0.9551616266944735,
+        "f2": 0.9890467639925707,
+        "missed": 19,
+        "over_redaction_rate": 0.02606587189331178
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9556197750025802,
+        "f2": 0.9907102934329948,
+        "missed": 1,
+        "over_redaction_rate": 0.02606587189331178
+      }
+    },
+    {
+      "threshold": 0.7,
+      "alone": {
+        "recall": 0.9975650249031544,
+        "precision": 0.9587564115984507,
+        "f2": 0.9895539770137263,
+        "missed": 22,
+        "over_redaction_rate": 0.02444938371388159
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9591836734693877,
+        "f2": 0.9914741230106212,
+        "missed": 1,
+        "over_redaction_rate": 0.02444938371388159
+      }
+    },
+    {
+      "threshold": 0.8,
+      "alone": {
+        "recall": 0.9975650249031544,
+        "precision": 0.9625932541767364,
+        "f2": 0.9903688489132443,
+        "missed": 22,
+        "over_redaction_rate": 0.022832895534451406
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9998893193137798,
+        "precision": 0.9629822189872101,
+        "f2": 0.9922833015410175,
+        "missed": 1,
+        "over_redaction_rate": 0.022832895534451406
+      }
+    },
+    {
+      "threshold": 0.9,
+      "alone": {
+        "recall": 0.9970116214720531,
+        "precision": 0.9675749894381073,
+        "f2": 0.9909818730663599,
+        "missed": 27,
+        "over_redaction_rate": 0.020138748568734426
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9996679579413392,
+        "precision": 0.9679138795986622,
+        "f2": 0.9931515492472055,
+        "missed": 3,
+        "over_redaction_rate": 0.020138748568734426
+      }
+    }
+  ],
+  "dev_sweep_gliner": [
+    {
+      "threshold": 0.1,
+      "alone": {
+        "recall": 0.879136690647482,
+        "precision": 0.968511808071973,
+        "f2": 0.8956672828216375,
+        "missed": 1092,
+        "over_redaction_rate": 0.0589681417121304
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.9006087437742114,
+        "precision": 0.969780549226526,
+        "f2": 0.9136422667038799,
+        "missed": 898,
+        "over_redaction_rate": 0.0589681417121304
+      }
+    },
+    {
+      "threshold": 0.15,
+      "alone": {
+        "recall": 0.8563364692861096,
+        "precision": 0.9766990291262136,
+        "f2": 0.8779757681448452,
+        "missed": 1298,
+        "over_redaction_rate": 0.05199703643833771
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.8855561704482567,
+        "precision": 0.9778570549883134,
+        "f2": 0.9025955458537369,
+        "missed": 1034,
+        "over_redaction_rate": 0.05199703643833771
+      }
+    },
+    {
+      "threshold": 0.2,
+      "alone": {
+        "recall": 0.8384061981184283,
+        "precision": 0.9816416123453505,
+        "f2": 0.8636087476316817,
+        "missed": 1460,
+        "over_redaction_rate": 0.04758537078197616
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.87393469839513,
+        "precision": 0.9827002632568634,
+        "f2": 0.8937180967006605,
+        "missed": 1139,
+        "over_redaction_rate": 0.04758537078197616
+      }
+    },
+    {
+      "threshold": 0.3,
+      "alone": {
+        "recall": 0.8023242944106254,
+        "precision": 0.9874037788663401,
+        "f2": 0.8335733811450223,
+        "missed": 1786,
+        "over_redaction_rate": 0.042298107361756584
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.84781405644715,
+        "precision": 0.9883071326490841,
+        "f2": 0.8726236686674094,
+        "missed": 1375,
+        "over_redaction_rate": 0.042298107361756584
+      }
+    },
+    {
+      "threshold": 0.4,
+      "alone": {
+        "recall": 0.7657996679579413,
+        "precision": 0.9911673781834242,
+        "f2": 0.802283684884542,
+        "missed": 2116,
+        "over_redaction_rate": 0.03805482589075234
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.8205866076369673,
+        "precision": 0.9919202800969567,
+        "f2": 0.8499488164865386,
+        "missed": 1621,
+        "over_redaction_rate": 0.03805482589075234
+      }
+    },
+    {
+      "threshold": 0.5,
+      "alone": {
+        "recall": 0.7246264526840066,
+        "precision": 0.9951698348395138,
+        "f2": 0.766290671753475,
+        "missed": 2488,
+        "over_redaction_rate": 0.03418198962753418
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.7910348644161593,
+        "precision": 0.9956619087601455,
+        "f2": 0.8249430948644443,
+        "missed": 1888,
+        "over_redaction_rate": 0.03418198962753418
+      }
+    },
+    {
+      "threshold": 0.6,
+      "alone": {
+        "recall": 0.6685113447703376,
+        "precision": 0.9973041280539174,
+        "f2": 0.7157021022496551,
+        "missed": 2995,
+        "over_redaction_rate": 0.03027547652724456
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.7509684560044272,
+        "precision": 0.9976460203030749,
+        "f2": 0.7900373196600069,
+        "missed": 2250,
+        "over_redaction_rate": 0.03027547652724456
+      }
+    },
+    {
+      "threshold": 0.7,
+      "alone": {
+        "recall": 0.5913669064748202,
+        "precision": 0.9982970671712393,
+        "f2": 0.6438572836407916,
+        "missed": 3692,
+        "over_redaction_rate": 0.026638378123526638
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.7031543995572772,
+        "precision": 0.99859375,
+        "f2": 0.7473775350390313,
+        "missed": 2682,
+        "over_redaction_rate": 0.026638378123526638
+      }
+    },
+    {
+      "threshold": 0.8,
+      "alone": {
+        "recall": 0.4830105146651909,
+        "precision": 0.9990779160903642,
+        "f2": 0.538658662130767,
+        "missed": 4671,
+        "over_redaction_rate": 0.02175523674816461
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.6462645268400664,
+        "precision": 0.9993226079593565,
+        "f2": 0.695401215384096,
+        "missed": 3196,
+        "over_redaction_rate": 0.02175523674816461
+      }
+    },
+    {
+      "threshold": 0.9,
+      "alone": {
+        "recall": 0.33115661317100165,
+        "precision": 1.0,
+        "f2": 0.3822958192783399,
+        "missed": 6043,
+        "over_redaction_rate": 0.015322960867515324
+      },
+      "with_fixed_shape_rules": {
+        "recall": 0.574322080796901,
+        "precision": 1.0,
+        "f2": 0.6277674272302741,
+        "missed": 3846,
+        "over_redaction_rate": 0.015322960867515324
+      }
+    }
+  ],
+  "test_notes": 1000,
+  "test": {
+    "presidio_default": {
+      "overall": {
+        "gold": 18413,
+        "caught": 13278,
+        "missed": 5135,
+        "recall": 0.7211209471569,
+        "recall_ci95": [
+          0.7145978587639235,
+          0.7275517875684856
+        ],
+        "predicted": 16175,
+        "precision": 0.9706336939721792,
+        "f2": 0.7602048576696782,
+        "notes_with_any_miss": 997,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 2779,
+        "over_redaction_rate": 0.050128975233147535
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 6320,
+          "recall": 0.800709489421006,
+          "recall_ci95": [
+            0.7917512932795532,
+            0.8093751114845995
+          ],
+          "caught_with_right_type": 6188,
+          "predicted": 7432,
+          "precision": 0.9965016146393972
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2642,
+          "recall": 0.9378771742988995,
+          "recall_ci95": [
+            0.9283532128145617,
+            0.9462084782779121
+          ],
+          "caught_with_right_type": 2641,
+          "predicted": 4664,
+          "precision": 0.9037307032590052
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 716,
+          "recall": 0.8453364817001181,
+          "recall_ci95": [
+            0.819430969334911,
+            0.8681235649050699
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 692,
+          "recall": 0.6865079365079365,
+          "recall_ci95": [
+            0.6572062171007506,
+            0.714393448301423
+          ],
+          "caught_with_right_type": 570,
+          "predicted": 1369,
+          "precision": 1.0
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1492,
+          "recall": 0.7840252233315818,
+          "recall_ci95": [
+            0.7649742211139903,
+            0.801931808206956
+          ],
+          "caught_with_right_type": 1448,
+          "predicted": 1701,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 9,
+          "recall": 0.02694610778443114,
+          "recall_ci95": [
+            0.014239778631431315,
+            0.05041063742153552
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 86,
+          "recall": 0.09523809523809523,
+          "recall_ci95": [
+            0.07777028019119388,
+            0.11613524862442286
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1177,
+          "recall": 0.618172268907563,
+          "recall_ci95": [
+            0.5961321715287039,
+            0.639736466622388
+          ],
+          "caught_with_right_type": 559,
+          "predicted": 1009,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 66,
+          "recall": 0.18591549295774648,
+          "recall_ci95": [
+            0.14888484562834065,
+            0.2296710408686542
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 78,
+          "recall": 0.17371937639198218,
+          "recall_ci95": [
+            0.14148210107925993,
+            0.21149253729318637
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00000",
+          "type": "ID",
+          "text": "1835 6162"
+        },
+        {
+          "id": "test-00000",
+          "type": "PHONE",
+          "text": "+1 542 752 0153"
+        },
+        {
+          "id": "test-00000",
+          "type": "PHONE",
+          "text": "+1 542 752 0153"
+        },
+        {
+          "id": "test-00000",
+          "type": "PHONE",
+          "text": "+1 542 752 0153"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "HOSPITAL",
+          "text": "Gonçalves do Oeste General Hospital"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Holger"
+        },
+        {
+          "id": "test-00002",
+          "type": "ID",
+          "text": "MRN-039102"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "POSTCODE",
+          "text": "T54 5GS"
+        },
+        {
+          "id": "test-00002",
+          "type": "CITY",
+          "text": "Tobyside"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00003",
+          "type": "EMAIL",
+          "text": "fracci.j@mail.example"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "VALTTERI GIRSCHNER"
+        },
+        {
+          "id": "test-00004",
+          "type": "DATE",
+          "text": "Oct 28"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Berthold"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "BERTHOLD GIRSCHNER"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "CITY",
+          "text": "Zaragoza"
+        },
+        {
+          "id": "test-00004",
+          "type": "POSTCODE",
+          "text": "0817 SF"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "EMAIL",
+          "text": "berthold.girschner@lettermail.example"
+        },
+        {
+          "id": "test-00005",
+          "type": "PHONE",
+          "text": "(000) 765-5660"
+        },
+        {
+          "id": "test-00005",
+          "type": "EMAIL",
+          "text": "stephen.morgagni@freemail.example"
+        },
+        {
+          "id": "test-00005",
+          "type": "HOSPITAL",
+          "text": "St Karataş's Medical Center"
+        },
+        {
+          "id": "test-00005",
+          "type": "PHONE",
+          "text": "(000) 765-5660"
+        },
+        {
+          "id": "test-00006",
+          "type": "ID",
+          "text": "NO 83 04 99 H"
+        },
+        {
+          "id": "test-00006",
+          "type": "NAME",
+          "text": "ADELARDO FRANKE"
+        },
+        {
+          "id": "test-00006",
+          "type": "HOSPITAL",
+          "text": "St Romeo's Infirmary"
+        },
+        {
+          "id": "test-00006",
+          "type": "HOSPITAL",
+          "text": "St Romeo's Infirmary"
+        },
+        {
+          "id": "test-00007",
+          "type": "STREET",
+          "text": "29a Bora Nagar"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "C. Schleich"
+        },
+        {
+          "id": "test-00007",
+          "type": "STREET",
+          "text": "29a Bora Nagar"
+        },
+        {
+          "id": "test-00007",
+          "type": "POSTCODE",
+          "text": "K13 1EW"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Ada Conlan"
+        },
+        {
+          "id": "test-00008",
+          "type": "STREET",
+          "text": "49b Avenida Heliodoro Tomás"
+        },
+        {
+          "id": "test-00008",
+          "type": "AGE",
+          "text": "2"
+        },
+        {
+          "id": "test-00009",
+          "type": "AGE",
+          "text": "101"
+        },
+        {
+          "id": "test-00009",
+          "type": "ID",
+          "text": "13-190-243"
+        },
+        {
+          "id": "test-00009",
+          "type": "ID",
+          "text": "LQX111859415"
+        },
+        {
+          "id": "test-00009",
+          "type": "NAME",
+          "text": "Abbi"
+        },
+        {
+          "id": "test-00009",
+          "type": "STREET",
+          "text": "157 Zahfer Inlet"
+        },
+        {
+          "id": "test-00009",
+          "type": "STREET",
+          "text": "157 Zahfer Inlet"
+        },
+        {
+          "id": "test-00009",
+          "type": "CITY",
+          "text": "Pontevedra"
+        },
+        {
+          "id": "test-00009",
+          "type": "POSTCODE",
+          "text": "23661"
+        },
+        {
+          "id": "test-00009",
+          "type": "EMAIL",
+          "text": "tine.beran@privatemail.example"
+        },
+        {
+          "id": "test-00009",
+          "type": "HOSPITAL",
+          "text": "Labado Memorial Hospital"
+        },
+        {
+          "id": "test-00010",
+          "type": "NAME",
+          "text": "Griffin, Taşar"
+        },
+        {
+          "id": "test-00010",
+          "type": "ID",
+          "text": "26-025-915"
+        },
+        {
+          "id": "test-00010",
+          "type": "ID",
+          "text": "AY 87 95 97 K"
+        },
+        {
+          "id": "test-00010",
+          "type": "STREET",
+          "text": "Flat 27, 151 Arslan Station"
+        },
+        {
+          "id": "test-00010",
+          "type": "POSTCODE",
+          "text": "WL5 2NM"
+        },
+        {
+          "id": "test-00010",
+          "type": "CITY",
+          "text": "Jílové"
+        },
+        {
+          "id": "test-00010",
+          "type": "NAME",
+          "text": "Taşar"
+        }
+      ]
+    },
+    "rules": {
+      "overall": {
+        "gold": 18413,
+        "caught": 11156,
+        "missed": 7257,
+        "recall": 0.6058762830608809,
+        "recall_ci95": [
+          0.5987965682145843,
+          0.6129118280828568
+        ],
+        "predicted": 11676,
+        "precision": 1.0,
+        "f2": 0.6577209697198377,
+        "notes_with_any_miss": 1000,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 18,
+        "over_redaction_rate": 0.0003246928946371557
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 3394,
+          "recall": 0.43000126694539464,
+          "recall_ci95": [
+            0.4191158061138633,
+            0.4409548327602912
+          ],
+          "caught_with_right_type": 3379,
+          "predicted": 3754,
+          "precision": 1.0
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2817,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9986381369304821,
+            1.0
+          ],
+          "caught_with_right_type": 2817,
+          "predicted": 2817,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 847,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9954849410278014,
+            1.0
+          ],
+          "caught_with_right_type": 847,
+          "predicted": 847,
+          "precision": 1.0
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 1008,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9962033583122101,
+            1.0
+          ],
+          "caught_with_right_type": 1008,
+          "predicted": 1008,
+          "precision": 1.0
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979853596649036,
+            1.0
+          ],
+          "caught_with_right_type": 1903,
+          "predicted": 1903,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 334,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9886289906275604,
+            1.0
+          ],
+          "caught_with_right_type": 334,
+          "predicted": 334,
+          "precision": 1.0
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 198,
+          "recall": 0.21926910299003322,
+          "recall_ci95": [
+            0.19350250942009378,
+            0.24741418430017664
+          ],
+          "caught_with_right_type": 198,
+          "predicted": 260,
+          "precision": 1.0
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 7,
+          "recall": 0.003676470588235294,
+          "recall_ci95": [
+            0.0017819963509203562,
+            0.00756972341449413
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 11,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 231,
+          "recall": 0.6507042253521127,
+          "recall_ci95": [
+            0.5997365146579959,
+            0.6984451900273027
+          ],
+          "caught_with_right_type": 231,
+          "predicted": 304,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 417,
+          "recall": 0.9287305122494433,
+          "recall_ci95": [
+            0.9011197110474021,
+            0.949067197575834
+          ],
+          "caught_with_right_type": 417,
+          "predicted": 438,
+          "precision": 1.0
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00000",
+          "type": "NAME",
+          "text": "Cesarotti, Martyn"
+        },
+        {
+          "id": "test-00000",
+          "type": "NAME",
+          "text": "Martyn"
+        },
+        {
+          "id": "test-00000",
+          "type": "NAME",
+          "text": "Nakip"
+        },
+        {
+          "id": "test-00000",
+          "type": "CITY",
+          "text": "Bjert"
+        },
+        {
+          "id": "test-00000",
+          "type": "NAME",
+          "text": "Martyn"
+        },
+        {
+          "id": "test-00000",
+          "type": "CITY",
+          "text": "Bjert"
+        },
+        {
+          "id": "test-00000",
+          "type": "NAME",
+          "text": "Martyn"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar Harloff"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Harloff"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Harloff"
+        },
+        {
+          "id": "test-00001",
+          "type": "CITY",
+          "text": "Soriano Nel Cimino"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "CITY",
+          "text": "Soriano Nel Cimino"
+        },
+        {
+          "id": "test-00001",
+          "type": "HOSPITAL",
+          "text": "Gonçalves do Oeste General Hospital"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Kraus"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Holger"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "CITY",
+          "text": "Tobyside"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Nout Matias Kraus"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "CITY",
+          "text": "Tobyside"
+        },
+        {
+          "id": "test-00002",
+          "type": "CITY",
+          "text": "Tobyside"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Holger"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza Fracci"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Jim"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Katerina"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "CITY",
+          "text": "Zaragoza"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "VALTTERI GIRSCHNER"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Berthold"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "BERTHOLD GIRSCHNER"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "CITY",
+          "text": "Zaragoza"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "CITY",
+          "text": "Zaragoza"
+        },
+        {
+          "id": "test-00004",
+          "type": "CITY",
+          "text": "Zaragoza"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Werner Uroda"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Capuana"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Arie"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Stephen"
+        },
+        {
+          "id": "test-00005",
+          "type": "CITY",
+          "text": "East Yücelen"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Morgagni, Stephen"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Arie"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Naide Moraes"
+        },
+        {
+          "id": "test-00006",
+          "type": "NAME",
+          "text": "Adelardo Franke"
+        },
+        {
+          "id": "test-00006",
+          "type": "NAME",
+          "text": "Franke"
+        },
+        {
+          "id": "test-00006",
+          "type": "NAME",
+          "text": "ADELARDO FRANKE"
+        },
+        {
+          "id": "test-00006",
+          "type": "NAME",
+          "text": "Åge Payet"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Nikodem Teun Schleich"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Şama"
+        },
+        {
+          "id": "test-00007",
+          "type": "STREET",
+          "text": "29a Bora Nagar"
+        },
+        {
+          "id": "test-00007",
+          "type": "CITY",
+          "text": "Reda"
+        }
+      ]
+    },
+    "gliner_alone": {
+      "overall": {
+        "gold": 18413,
+        "caught": 15796,
+        "missed": 2617,
+        "recall": 0.8578721555422799,
+        "recall_ci95": [
+          0.8527538331957982,
+          0.8628411795777275
+        ],
+        "predicted": 15100,
+        "precision": 0.9702649006622517,
+        "f2": 0.878218219052632,
+        "notes_with_any_miss": 868,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 3097,
+        "over_redaction_rate": 0.05586521637173729
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 5750,
+          "recall": 0.728493601925757,
+          "recall_ci95": [
+            0.7185726461426465,
+            0.7381922457857923
+          ],
+          "caught_with_right_type": 5644,
+          "predicted": 5282,
+          "precision": 0.9982960999621355
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2747,
+          "recall": 0.9751508697195598,
+          "recall_ci95": [
+            0.9687228696260607,
+            0.9802846889692182
+          ],
+          "caught_with_right_type": 2747,
+          "predicted": 2748,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 847,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9954849410278014,
+            1.0
+          ],
+          "caught_with_right_type": 847,
+          "predicted": 852,
+          "precision": 0.9953051643192489
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 952,
+          "recall": 0.9444444444444444,
+          "recall_ci95": [
+            0.9285424846701762,
+            0.9569716116073439
+          ],
+          "caught_with_right_type": 941,
+          "predicted": 1067,
+          "precision": 0.9278350515463918
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1834,
+          "recall": 0.9637414608512874,
+          "recall_ci95": [
+            0.954364903991392,
+            0.9712494732070078
+          ],
+          "caught_with_right_type": 1777,
+          "predicted": 1788,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 324,
+          "recall": 0.9700598802395209,
+          "recall_ci95": [
+            0.9457721244068124,
+            0.983657525464607
+          ],
+          "caught_with_right_type": 324,
+          "predicted": 335,
+          "precision": 1.0
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 791,
+          "recall": 0.875968992248062,
+          "recall_ci95": [
+            0.8528636737940961,
+            0.8958889198231353
+          ],
+          "caught_with_right_type": 744,
+          "predicted": 758,
+          "precision": 1.0
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1832,
+          "recall": 0.9621848739495799,
+          "recall_ci95": [
+            0.9526443093736283,
+            0.9698641420617529
+          ],
+          "caught_with_right_type": 1065,
+          "predicted": 1071,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 274,
+          "recall": 0.7718309859154929,
+          "recall_ci95": [
+            0.7254030430362718,
+            0.8124387233587059
+          ],
+          "caught_with_right_type": 62,
+          "predicted": 103,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 445,
+          "recall": 0.9910913140311804,
+          "recall_ci95": [
+            0.9773201155161613,
+            0.9965303434522728
+          ],
+          "caught_with_right_type": 445,
+          "predicted": 1096,
+          "precision": 0.6724452554744526
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Harloff"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "POSTCODE",
+          "text": "T54 5GS"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Holger"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Girschner"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Berthold"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "POSTCODE",
+          "text": "0817 SF"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00005",
+          "type": "DATE",
+          "text": "Mar 24"
+        },
+        {
+          "id": "test-00007",
+          "type": "DATE",
+          "text": "2023-01-03"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Schleich"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Nikodem"
+        },
+        {
+          "id": "test-00007",
+          "type": "POSTCODE",
+          "text": "K13 1EW"
+        },
+        {
+          "id": "test-00008",
+          "type": "NAME",
+          "text": "Tammy"
+        },
+        {
+          "id": "test-00008",
+          "type": "NAME",
+          "text": "Havlíčková"
+        },
+        {
+          "id": "test-00009",
+          "type": "NAME",
+          "text": "A. Beran"
+        },
+        {
+          "id": "test-00010",
+          "type": "POSTCODE",
+          "text": "WL5 2NM"
+        },
+        {
+          "id": "test-00010",
+          "type": "NAME",
+          "text": "Taşar"
+        },
+        {
+          "id": "test-00010",
+          "type": "NAME",
+          "text": "Griffin"
+        },
+        {
+          "id": "test-00011",
+          "type": "NAME",
+          "text": "Nair"
+        },
+        {
+          "id": "test-00012",
+          "type": "NAME",
+          "text": "Ámbar"
+        },
+        {
+          "id": "test-00012",
+          "type": "NAME",
+          "text": "Ámbar"
+        },
+        {
+          "id": "test-00013",
+          "type": "NAME",
+          "text": "Oleksiuk"
+        },
+        {
+          "id": "test-00013",
+          "type": "NAME",
+          "text": "Émile"
+        },
+        {
+          "id": "test-00013",
+          "type": "CITY",
+          "text": "Alexandraport"
+        },
+        {
+          "id": "test-00014",
+          "type": "CITY",
+          "text": "Sarahland"
+        },
+        {
+          "id": "test-00014",
+          "type": "NAME",
+          "text": "Trąbka"
+        },
+        {
+          "id": "test-00014",
+          "type": "NAME",
+          "text": "Eloah"
+        },
+        {
+          "id": "test-00014",
+          "type": "NAME",
+          "text": "João"
+        },
+        {
+          "id": "test-00014",
+          "type": "NAME",
+          "text": "Trąbka"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Oganer"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Hermanni"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Oganer"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "H. Arellano"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Arellano"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Hermanni"
+        },
+        {
+          "id": "test-00016",
+          "type": "NAME",
+          "text": "Alpsü"
+        },
+        {
+          "id": "test-00016",
+          "type": "NAME",
+          "text": "Alpsü"
+        },
+        {
+          "id": "test-00016",
+          "type": "NAME",
+          "text": "Soykan"
+        },
+        {
+          "id": "test-00017",
+          "type": "NAME",
+          "text": "Rebecca"
+        },
+        {
+          "id": "test-00018",
+          "type": "NAME",
+          "text": "Walker"
+        },
+        {
+          "id": "test-00018",
+          "type": "NAME",
+          "text": "Salimet"
+        },
+        {
+          "id": "test-00018",
+          "type": "CITY",
+          "text": "South Ritaville"
+        },
+        {
+          "id": "test-00019",
+          "type": "NAME",
+          "text": "Aradhana"
+        },
+        {
+          "id": "test-00022",
+          "type": "NAME",
+          "text": "Sai"
+        },
+        {
+          "id": "test-00022",
+          "type": "NAME",
+          "text": "Cherie"
+        },
+        {
+          "id": "test-00022",
+          "type": "NAME",
+          "text": "Sai"
+        },
+        {
+          "id": "test-00023",
+          "type": "STREET",
+          "text": "107 Callejón Leonel Campos"
+        },
+        {
+          "id": "test-00023",
+          "type": "POSTCODE",
+          "text": "76881"
+        },
+        {
+          "id": "test-00023",
+          "type": "NAME",
+          "text": "S. Leino"
+        },
+        {
+          "id": "test-00023",
+          "type": "STREET",
+          "text": "107 Callejón Leonel Campos"
+        },
+        {
+          "id": "test-00024",
+          "type": "NAME",
+          "text": "Sebastiano"
+        }
+      ]
+    },
+    "rules_fixed_shape_plus_gliner": {
+      "overall": {
+        "gold": 18413,
+        "caught": 16056,
+        "missed": 2357,
+        "recall": 0.8719926139140824,
+        "recall_ci95": [
+          0.8670891166815617,
+          0.8767409220151927
+        ],
+        "predicted": 15617,
+        "precision": 0.9712492796311711,
+        "f2": 0.8901871201575652,
+        "notes_with_any_miss": 841,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 3097,
+        "over_redaction_rate": 0.05586521637173729
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 5750,
+          "recall": 0.728493601925757,
+          "recall_ci95": [
+            0.7185726461426465,
+            0.7381922457857923
+          ],
+          "caught_with_right_type": 5644,
+          "predicted": 5282,
+          "precision": 0.9982960999621355
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2817,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9986381369304821,
+            1.0
+          ],
+          "caught_with_right_type": 2817,
+          "predicted": 2818,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 847,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9954849410278014,
+            1.0
+          ],
+          "caught_with_right_type": 847,
+          "predicted": 852,
+          "precision": 0.9953051643192489
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 1008,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9962033583122101,
+            1.0
+          ],
+          "caught_with_right_type": 1008,
+          "predicted": 1129,
+          "precision": 0.9317980513728964
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979853596649036,
+            1.0
+          ],
+          "caught_with_right_type": 1903,
+          "predicted": 1914,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 334,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9886289906275604,
+            1.0
+          ],
+          "caught_with_right_type": 334,
+          "predicted": 336,
+          "precision": 1.0
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 791,
+          "recall": 0.875968992248062,
+          "recall_ci95": [
+            0.8528636737940961,
+            0.8958889198231353
+          ],
+          "caught_with_right_type": 744,
+          "predicted": 758,
+          "precision": 1.0
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1832,
+          "recall": 0.9621848739495799,
+          "recall_ci95": [
+            0.9526443093736283,
+            0.9698641420617529
+          ],
+          "caught_with_right_type": 1065,
+          "predicted": 1071,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 329,
+          "recall": 0.9267605633802817,
+          "recall_ci95": [
+            0.8948510873517272,
+            0.9495326184393518
+          ],
+          "caught_with_right_type": 250,
+          "predicted": 361,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 445,
+          "recall": 0.9910913140311804,
+          "recall_ci95": [
+            0.9773201155161613,
+            0.9965303434522728
+          ],
+          "caught_with_right_type": 445,
+          "predicted": 1096,
+          "precision": 0.6724452554744526
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Harloff"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Holger"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Girschner"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Berthold"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Schleich"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Nikodem"
+        },
+        {
+          "id": "test-00008",
+          "type": "NAME",
+          "text": "Tammy"
+        },
+        {
+          "id": "test-00008",
+          "type": "NAME",
+          "text": "Havlíčková"
+        },
+        {
+          "id": "test-00009",
+          "type": "NAME",
+          "text": "A. Beran"
+        },
+        {
+          "id": "test-00010",
+          "type": "NAME",
+          "text": "Taşar"
+        },
+        {
+          "id": "test-00010",
+          "type": "NAME",
+          "text": "Griffin"
+        },
+        {
+          "id": "test-00011",
+          "type": "NAME",
+          "text": "Nair"
+        },
+        {
+          "id": "test-00012",
+          "type": "NAME",
+          "text": "Ámbar"
+        },
+        {
+          "id": "test-00012",
+          "type": "NAME",
+          "text": "Ámbar"
+        },
+        {
+          "id": "test-00013",
+          "type": "NAME",
+          "text": "Oleksiuk"
+        },
+        {
+          "id": "test-00013",
+          "type": "NAME",
+          "text": "Émile"
+        },
+        {
+          "id": "test-00013",
+          "type": "CITY",
+          "text": "Alexandraport"
+        },
+        {
+          "id": "test-00014",
+          "type": "CITY",
+          "text": "Sarahland"
+        },
+        {
+          "id": "test-00014",
+          "type": "NAME",
+          "text": "Trąbka"
+        },
+        {
+          "id": "test-00014",
+          "type": "NAME",
+          "text": "Eloah"
+        },
+        {
+          "id": "test-00014",
+          "type": "NAME",
+          "text": "João"
+        },
+        {
+          "id": "test-00014",
+          "type": "NAME",
+          "text": "Trąbka"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Oganer"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Hermanni"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Oganer"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "H. Arellano"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Arellano"
+        },
+        {
+          "id": "test-00015",
+          "type": "NAME",
+          "text": "Hermanni"
+        },
+        {
+          "id": "test-00016",
+          "type": "NAME",
+          "text": "Alpsü"
+        },
+        {
+          "id": "test-00016",
+          "type": "NAME",
+          "text": "Alpsü"
+        },
+        {
+          "id": "test-00016",
+          "type": "NAME",
+          "text": "Soykan"
+        },
+        {
+          "id": "test-00017",
+          "type": "NAME",
+          "text": "Rebecca"
+        },
+        {
+          "id": "test-00018",
+          "type": "NAME",
+          "text": "Walker"
+        },
+        {
+          "id": "test-00018",
+          "type": "NAME",
+          "text": "Salimet"
+        },
+        {
+          "id": "test-00018",
+          "type": "CITY",
+          "text": "South Ritaville"
+        },
+        {
+          "id": "test-00019",
+          "type": "NAME",
+          "text": "Aradhana"
+        },
+        {
+          "id": "test-00022",
+          "type": "NAME",
+          "text": "Sai"
+        },
+        {
+          "id": "test-00022",
+          "type": "NAME",
+          "text": "Cherie"
+        },
+        {
+          "id": "test-00022",
+          "type": "NAME",
+          "text": "Sai"
+        },
+        {
+          "id": "test-00023",
+          "type": "STREET",
+          "text": "107 Callejón Leonel Campos"
+        },
+        {
+          "id": "test-00023",
+          "type": "POSTCODE",
+          "text": "76881"
+        },
+        {
+          "id": "test-00023",
+          "type": "NAME",
+          "text": "S. Leino"
+        },
+        {
+          "id": "test-00023",
+          "type": "STREET",
+          "text": "107 Callejón Leonel Campos"
+        },
+        {
+          "id": "test-00024",
+          "type": "NAME",
+          "text": "Sebastiano"
+        },
+        {
+          "id": "test-00025",
+          "type": "NAME",
+          "text": "Nachiket"
+        },
+        {
+          "id": "test-00025",
+          "type": "NAME",
+          "text": "Nout"
+        },
+        {
+          "id": "test-00026",
+          "type": "NAME",
+          "text": "Weir"
+        },
+        {
+          "id": "test-00026",
+          "type": "NAME",
+          "text": "Anette"
+        },
+        {
+          "id": "test-00027",
+          "type": "NAME",
+          "text": "Ikonen"
+        },
+        {
+          "id": "test-00027",
+          "type": "NAME",
+          "text": "Ainara"
+        }
+      ]
+    },
+    "model_argmax": {
+      "overall": {
+        "gold": 18413,
+        "caught": 18382,
+        "missed": 31,
+        "recall": 0.998316406886439,
+        "recall_ci95": [
+          0.9976112993846602,
+          0.9988136250714419
+        ],
+        "predicted": 18392,
+        "precision": 0.9883101348412353,
+        "f2": 0.996298975669767,
+        "notes_with_any_miss": 31,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 452,
+        "over_redaction_rate": 0.00815339935422191
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 7890,
+          "recall": 0.999619916381604,
+          "recall_ci95": [
+            0.9988829982120738,
+            0.9998707313802736
+          ],
+          "caught_with_right_type": 7817,
+          "predicted": 7304,
+          "precision": 0.9994523548740416
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2817,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9986381369304821,
+            1.0
+          ],
+          "caught_with_right_type": 2817,
+          "predicted": 2821,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 833,
+          "recall": 0.9834710743801653,
+          "recall_ci95": [
+            0.9724473261738992,
+            0.9901290217620741
+          ],
+          "caught_with_right_type": 810,
+          "predicted": 810,
+          "precision": 1.0
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 994,
+          "recall": 0.9861111111111112,
+          "recall_ci95": [
+            0.9768220706523462,
+            0.9917089721511915
+          ],
+          "caught_with_right_type": 993,
+          "predicted": 1102,
+          "precision": 1.0
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979853596649036,
+            1.0
+          ],
+          "caught_with_right_type": 1889,
+          "predicted": 1916,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 334,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9886289906275604,
+            1.0
+          ],
+          "caught_with_right_type": 334,
+          "predicted": 336,
+          "precision": 0.9940476190476191
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.995763758521885,
+            0.9999999999999998
+          ],
+          "caught_with_right_type": 903,
+          "predicted": 1322,
+          "precision": 0.850983358547655
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1904,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979864156437305,
+            0.9999999999999999
+          ],
+          "caught_with_right_type": 1855,
+          "predicted": 1864,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 355,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9892944407783268,
+            1.0
+          ],
+          "caught_with_right_type": 355,
+          "predicted": 362,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 449,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9915166804463195,
+            1.0
+          ],
+          "caught_with_right_type": 449,
+          "predicted": 555,
+          "precision": 0.9783783783783784
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00006",
+          "type": "ID",
+          "text": "NO 83 04 99 H"
+        },
+        {
+          "id": "test-00014",
+          "type": "ID",
+          "text": "PW 36 77 43 B"
+        },
+        {
+          "id": "test-00057",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00074",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00128",
+          "type": "ID",
+          "text": "SQ 52 21 18 U"
+        },
+        {
+          "id": "test-00173",
+          "type": "AGE",
+          "text": "104"
+        },
+        {
+          "id": "test-00195",
+          "type": "ID",
+          "text": "NQ 67 28 94 I"
+        },
+        {
+          "id": "test-00203",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00209",
+          "type": "ID",
+          "text": "YV 18 14 47 A"
+        },
+        {
+          "id": "test-00213",
+          "type": "ID",
+          "text": "ZQ 61 18 45 L"
+        },
+        {
+          "id": "test-00236",
+          "type": "ID",
+          "text": "PQ 00 97 77 P"
+        },
+        {
+          "id": "test-00243",
+          "type": "NAME",
+          "text": "Room, Ina"
+        },
+        {
+          "id": "test-00251",
+          "type": "AGE",
+          "text": "1"
+        },
+        {
+          "id": "test-00264",
+          "type": "NAME",
+          "text": "Pastor Dörr"
+        },
+        {
+          "id": "test-00313",
+          "type": "ID",
+          "text": "LN 44 89 24 R"
+        },
+        {
+          "id": "test-00337",
+          "type": "ID",
+          "text": "MI 89 46 56 Z"
+        },
+        {
+          "id": "test-00401",
+          "type": "NAME",
+          "text": "PASTOR ŠTĚPÁNEK"
+        },
+        {
+          "id": "test-00429",
+          "type": "AGE",
+          "text": "1"
+        },
+        {
+          "id": "test-00441",
+          "type": "AGE",
+          "text": "103"
+        },
+        {
+          "id": "test-00575",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00580",
+          "type": "ID",
+          "text": "IE 75 63 95 A"
+        },
+        {
+          "id": "test-00585",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00743",
+          "type": "AGE",
+          "text": "1"
+        },
+        {
+          "id": "test-00758",
+          "type": "ID",
+          "text": "QY 23 16 88 A"
+        },
+        {
+          "id": "test-00837",
+          "type": "ID",
+          "text": "DD 92 38 68 W"
+        },
+        {
+          "id": "test-00870",
+          "type": "ID",
+          "text": "PN 34 86 60 Q"
+        },
+        {
+          "id": "test-00872",
+          "type": "ID",
+          "text": "QG 17 34 29 T"
+        },
+        {
+          "id": "test-00908",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00921",
+          "type": "AGE",
+          "text": "1"
+        },
+        {
+          "id": "test-00966",
+          "type": "AGE",
+          "text": "8"
+        },
+        {
+          "id": "test-00983",
+          "type": "AGE",
+          "text": "1"
+        }
+      ]
+    },
+    "model_alone": {
+      "overall": {
+        "gold": 18413,
+        "caught": 18343,
+        "missed": 70,
+        "recall": 0.9961983381306686,
+        "recall_ci95": [
+          0.9952000206712206,
+          0.9969896498963973
+        ],
+        "predicted": 18327,
+        "precision": 0.9909423255306379,
+        "f2": 0.9951426798286163,
+        "notes_with_any_miss": 68,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 315,
+        "over_redaction_rate": 0.005682125656150225
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 7890,
+          "recall": 0.999619916381604,
+          "recall_ci95": [
+            0.9988829982120738,
+            0.9998707313802736
+          ],
+          "caught_with_right_type": 7817,
+          "predicted": 7320,
+          "precision": 0.9993169398907104
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2816,
+          "recall": 0.9996450124245652,
+          "recall_ci95": [
+            0.9979917938290064,
+            0.9999373348395446
+          ],
+          "caught_with_right_type": 2816,
+          "predicted": 2821,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 802,
+          "recall": 0.9468713105076741,
+          "recall_ci95": [
+            0.9296482133593358,
+            0.9600591070161608
+          ],
+          "caught_with_right_type": 780,
+          "predicted": 780,
+          "precision": 1.0
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 987,
+          "recall": 0.9791666666666666,
+          "recall_ci95": [
+            0.968360873081634,
+            0.9863340119675672
+          ],
+          "caught_with_right_type": 986,
+          "predicted": 1102,
+          "precision": 1.0
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979853596649036,
+            1.0
+          ],
+          "caught_with_right_type": 1889,
+          "predicted": 1916,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 334,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9886289906275604,
+            1.0
+          ],
+          "caught_with_right_type": 334,
+          "predicted": 334,
+          "precision": 1.0
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.995763758521885,
+            0.9999999999999998
+          ],
+          "caught_with_right_type": 903,
+          "predicted": 1284,
+          "precision": 0.8753894080996885
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1904,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979864156437305,
+            0.9999999999999999
+          ],
+          "caught_with_right_type": 1855,
+          "predicted": 1864,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 355,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9892944407783268,
+            1.0
+          ],
+          "caught_with_right_type": 355,
+          "predicted": 362,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 449,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9915166804463195,
+            1.0
+          ],
+          "caught_with_right_type": 449,
+          "predicted": 544,
+          "precision": 0.9981617647058824
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00006",
+          "type": "ID",
+          "text": "NO 83 04 99 H"
+        },
+        {
+          "id": "test-00014",
+          "type": "ID",
+          "text": "PW 36 77 43 B"
+        },
+        {
+          "id": "test-00057",
+          "type": "ID",
+          "text": "GB 88 73 13 X"
+        },
+        {
+          "id": "test-00057",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00074",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00102",
+          "type": "ID",
+          "text": "JP 06 26 98 J"
+        },
+        {
+          "id": "test-00103",
+          "type": "AGE",
+          "text": "104"
+        },
+        {
+          "id": "test-00128",
+          "type": "ID",
+          "text": "SQ 52 21 18 U"
+        },
+        {
+          "id": "test-00129",
+          "type": "AGE",
+          "text": "99"
+        },
+        {
+          "id": "test-00173",
+          "type": "AGE",
+          "text": "104"
+        },
+        {
+          "id": "test-00195",
+          "type": "ID",
+          "text": "NQ 67 28 94 I"
+        },
+        {
+          "id": "test-00200",
+          "type": "AGE",
+          "text": "2"
+        },
+        {
+          "id": "test-00203",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00209",
+          "type": "ID",
+          "text": "YV 18 14 47 A"
+        },
+        {
+          "id": "test-00213",
+          "type": "ID",
+          "text": "ZQ 61 18 45 L"
+        },
+        {
+          "id": "test-00236",
+          "type": "ID",
+          "text": "PQ 00 97 77 P"
+        },
+        {
+          "id": "test-00243",
+          "type": "NAME",
+          "text": "Room, Ina"
+        },
+        {
+          "id": "test-00243",
+          "type": "AGE",
+          "text": "93"
+        },
+        {
+          "id": "test-00251",
+          "type": "AGE",
+          "text": "1"
+        },
+        {
+          "id": "test-00264",
+          "type": "NAME",
+          "text": "Pastor Dörr"
+        },
+        {
+          "id": "test-00277",
+          "type": "AGE",
+          "text": "3"
+        },
+        {
+          "id": "test-00313",
+          "type": "ID",
+          "text": "LN 44 89 24 R"
+        },
+        {
+          "id": "test-00322",
+          "type": "AGE",
+          "text": "30"
+        },
+        {
+          "id": "test-00337",
+          "type": "ID",
+          "text": "MI 89 46 56 Z"
+        },
+        {
+          "id": "test-00354",
+          "type": "AGE",
+          "text": "64"
+        },
+        {
+          "id": "test-00357",
+          "type": "AGE",
+          "text": "2"
+        },
+        {
+          "id": "test-00373",
+          "type": "AGE",
+          "text": "104"
+        },
+        {
+          "id": "test-00401",
+          "type": "NAME",
+          "text": "PASTOR ŠTĚPÁNEK"
+        },
+        {
+          "id": "test-00419",
+          "type": "AGE",
+          "text": "102"
+        },
+        {
+          "id": "test-00428",
+          "type": "AGE",
+          "text": "25"
+        },
+        {
+          "id": "test-00429",
+          "type": "AGE",
+          "text": "1"
+        },
+        {
+          "id": "test-00441",
+          "type": "AGE",
+          "text": "103"
+        },
+        {
+          "id": "test-00472",
+          "type": "AGE",
+          "text": "5"
+        },
+        {
+          "id": "test-00489",
+          "type": "AGE",
+          "text": "3"
+        },
+        {
+          "id": "test-00490",
+          "type": "ID",
+          "text": "OZ 48 49 42 P"
+        },
+        {
+          "id": "test-00508",
+          "type": "AGE",
+          "text": "9"
+        },
+        {
+          "id": "test-00510",
+          "type": "AGE",
+          "text": "2"
+        },
+        {
+          "id": "test-00521",
+          "type": "ID",
+          "text": "CH 54 37 64 U"
+        },
+        {
+          "id": "test-00526",
+          "type": "ID",
+          "text": "CM 56 16 59 K"
+        },
+        {
+          "id": "test-00575",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00580",
+          "type": "ID",
+          "text": "IE 75 63 95 A"
+        },
+        {
+          "id": "test-00585",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00628",
+          "type": "AGE",
+          "text": "66"
+        },
+        {
+          "id": "test-00642",
+          "type": "AGE",
+          "text": "99"
+        },
+        {
+          "id": "test-00662",
+          "type": "AGE",
+          "text": "95"
+        },
+        {
+          "id": "test-00667",
+          "type": "AGE",
+          "text": "103"
+        },
+        {
+          "id": "test-00671",
+          "type": "ID",
+          "text": "AA 11 49 06 E"
+        },
+        {
+          "id": "test-00713",
+          "type": "AGE",
+          "text": "104"
+        },
+        {
+          "id": "test-00731",
+          "type": "AGE",
+          "text": "104"
+        },
+        {
+          "id": "test-00743",
+          "type": "AGE",
+          "text": "1"
+        },
+        {
+          "id": "test-00758",
+          "type": "ID",
+          "text": "QY 23 16 88 A"
+        },
+        {
+          "id": "test-00800",
+          "type": "ID",
+          "text": "TJ 79 58 91 C"
+        },
+        {
+          "id": "test-00805",
+          "type": "AGE",
+          "text": "103"
+        },
+        {
+          "id": "test-00821",
+          "type": "AGE",
+          "text": "100"
+        },
+        {
+          "id": "test-00837",
+          "type": "ID",
+          "text": "DD 92 38 68 W"
+        },
+        {
+          "id": "test-00863",
+          "type": "AGE",
+          "text": "1"
+        },
+        {
+          "id": "test-00870",
+          "type": "ID",
+          "text": "PN 34 86 60 Q"
+        },
+        {
+          "id": "test-00872",
+          "type": "ID",
+          "text": "QG 17 34 29 T"
+        },
+        {
+          "id": "test-00882",
+          "type": "AGE",
+          "text": "4"
+        },
+        {
+          "id": "test-00890",
+          "type": "DATE",
+          "text": "1 October"
+        }
+      ]
+    },
+    "rules_fixed_shape_plus_model": {
+      "overall": {
+        "gold": 18413,
+        "caught": 18410,
+        "missed": 3,
+        "recall": 0.9998370716341715,
+        "recall_ci95": [
+          0.9995210304122207,
+          0.999944589143306
+        ],
+        "predicted": 18458,
+        "precision": 0.9910066096001734,
+        "f2": 0.9980584120712321,
+        "notes_with_any_miss": 3,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 315,
+        "over_redaction_rate": 0.005682125656150225
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 7890,
+          "recall": 0.999619916381604,
+          "recall_ci95": [
+            0.9988829982120738,
+            0.9998707313802736
+          ],
+          "caught_with_right_type": 7817,
+          "predicted": 7320,
+          "precision": 0.9993169398907104
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2817,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9986381369304821,
+            1.0
+          ],
+          "caught_with_right_type": 2817,
+          "predicted": 2821,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 847,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9954849410278014,
+            1.0
+          ],
+          "caught_with_right_type": 847,
+          "predicted": 847,
+          "precision": 1.0
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 1008,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9962033583122101,
+            1.0
+          ],
+          "caught_with_right_type": 1008,
+          "predicted": 1103,
+          "precision": 1.0
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979853596649036,
+            1.0
+          ],
+          "caught_with_right_type": 1903,
+          "predicted": 1906,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 334,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9886289906275604,
+            1.0
+          ],
+          "caught_with_right_type": 334,
+          "predicted": 334,
+          "precision": 1.0
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.995763758521885,
+            0.9999999999999998
+          ],
+          "caught_with_right_type": 903,
+          "predicted": 1284,
+          "precision": 0.8753894080996885
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1904,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979864156437305,
+            0.9999999999999999
+          ],
+          "caught_with_right_type": 1855,
+          "predicted": 1864,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 355,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9892944407783268,
+            1.0
+          ],
+          "caught_with_right_type": 355,
+          "predicted": 435,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 449,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9915166804463195,
+            1.0
+          ],
+          "caught_with_right_type": 449,
+          "predicted": 544,
+          "precision": 0.9981617647058824
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00243",
+          "type": "NAME",
+          "text": "Room, Ina"
+        },
+        {
+          "id": "test-00264",
+          "type": "NAME",
+          "text": "Pastor Dörr"
+        },
+        {
+          "id": "test-00401",
+          "type": "NAME",
+          "text": "PASTOR ŠTĚPÁNEK"
+        }
+      ]
+    },
+    "rules_fixed_shape_plus_model_plus_gliner": {
+      "overall": {
+        "gold": 18413,
+        "caught": 18413,
+        "missed": 0,
+        "recall": 1.0,
+        "recall_ci95": [
+          0.9997914083161793,
+          0.9999999999999999
+        ],
+        "predicted": 19312,
+        "precision": 0.9682062966031483,
+        "f2": 0.9934753039190684,
+        "notes_with_any_miss": 0,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 3395,
+        "over_redaction_rate": 0.061240687627396866
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 7893,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.999513527028325,
+            1.0
+          ],
+          "caught_with_right_type": 7889,
+          "predicted": 7409,
+          "precision": 0.9981104062626536
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2817,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9986381369304821,
+            1.0
+          ],
+          "caught_with_right_type": 2817,
+          "predicted": 2822,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 847,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9954849410278014,
+            1.0
+          ],
+          "caught_with_right_type": 847,
+          "predicted": 852,
+          "precision": 0.9953051643192489
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 1008,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9962033583122101,
+            1.0
+          ],
+          "caught_with_right_type": 1008,
+          "predicted": 1219,
+          "precision": 0.9368334700574241
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979853596649036,
+            1.0
+          ],
+          "caught_with_right_type": 1903,
+          "predicted": 1917,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 334,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9886289906275604,
+            1.0
+          ],
+          "caught_with_right_type": 334,
+          "predicted": 336,
+          "precision": 1.0
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 903,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.995763758521885,
+            0.9999999999999998
+          ],
+          "caught_with_right_type": 903,
+          "predicted": 1294,
+          "precision": 0.8763523956723338
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1904,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9979864156437305,
+            0.9999999999999999
+          ],
+          "caught_with_right_type": 1859,
+          "predicted": 1874,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 355,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9892944407783268,
+            1.0
+          ],
+          "caught_with_right_type": 355,
+          "predicted": 473,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 449,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9915166804463195,
+            1.0
+          ],
+          "caught_with_right_type": 449,
+          "predicted": 1116,
+          "precision": 0.6783154121863799
+        }
+      },
+      "missed_examples": []
+    }
+  },
+  "replacement_check": {
+    "system": "rules_fixed_shape_plus_model",
+    "gold_identifiers_checked_3_chars_or_more": 17658,
+    "gold_identifier_text_still_present_as_whole_word_after_replacement": 10,
+    "date_spans_replaced": 5640,
+    "date_spans_in_a_format_the_shifter_cannot_read": 7
+  }
+}

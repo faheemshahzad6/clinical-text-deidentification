@@ -1,0 +1,1795 @@
+{
+  "gliner_model": "urchade/gliner_multi_pii-v1",
+  "gliner_revision": "1fcf13e85f4eef5394e1fcd406cf2ca9ea82351d",
+  "gliner_device": "cpu",
+  "presidio": "AnalyzerEngine() default, spaCy en_core_web_lg",
+  "gliner_score_floor_saved": 0.1,
+  "dev": {
+    "presidio_default": {
+      "overall": {
+        "gold": 9035,
+        "caught": 6540,
+        "missed": 2495,
+        "recall": 0.7238516878804648,
+        "recall_ci95": [
+          0.7145389284145226,
+          0.7329741688390016
+        ],
+        "predicted": 8603,
+        "precision": 0.9147971637800767,
+        "f2": 0.7553860097681901,
+        "notes_with_any_miss": 493,
+        "notes": 500,
+        "non_identifier_words": 29694,
+        "non_identifier_words_replaced": 2745,
+        "over_redaction_rate": 0.09244291776116387
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 2960,
+          "caught": 2465,
+          "recall": 0.8327702702702703,
+          "recall_ci95": [
+            0.8188967092174538,
+            0.8457811871991429
+          ],
+          "caught_with_right_type": 2418,
+          "predicted": 3223,
+          "precision": 0.9869686627365808
+        },
+        "DATE": {
+          "gold": 1258,
+          "caught": 1230,
+          "recall": 0.9777424483306836,
+          "recall_ci95": [
+            0.9680194356806345,
+            0.9845565453299773
+          ],
+          "caught_with_right_type": 1229,
+          "predicted": 2937,
+          "precision": 0.7701736465781409
+        },
+        "AGE": {
+          "gold": 703,
+          "caught": 698,
+          "recall": 0.9928876244665719,
+          "recall_ci95": [
+            0.9834593293424093,
+            0.9969583483947245
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "ID": {
+          "gold": 727,
+          "caught": 492,
+          "recall": 0.6767537826685007,
+          "recall_ci95": [
+            0.6419020671765424,
+            0.7097473189558289
+          ],
+          "caught_with_right_type": 398,
+          "predicted": 683,
+          "precision": 1.0
+        },
+        "PHONE": {
+          "gold": 662,
+          "caught": 515,
+          "recall": 0.7779456193353474,
+          "recall_ci95": [
+            0.744731275500449,
+            0.8079527262200804
+          ],
+          "caught_with_right_type": 496,
+          "predicted": 635,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 158,
+          "caught": 6,
+          "recall": 0.0379746835443038,
+          "recall_ci95": [
+            0.017518093902477168,
+            0.08036526859517487
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "STREET": {
+          "gold": 598,
+          "caught": 104,
+          "recall": 0.17391304347826086,
+          "recall_ci95": [
+            0.14564037915092193,
+            0.20634858272874873
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "CITY": {
+          "gold": 1134,
+          "caught": 810,
+          "recall": 0.7142857142857143,
+          "recall_ci95": [
+            0.6873030072245621,
+            0.7398214712617228
+          ],
+          "caught_with_right_type": 530,
+          "predicted": 1125,
+          "precision": 0.9857777777777778
+        },
+        "POSTCODE": {
+          "gold": 96,
+          "caught": 12,
+          "recall": 0.125,
+          "recall_ci95": [
+            0.07297128992395069,
+            0.2058864206896613
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "HOSPITAL": {
+          "gold": 739,
+          "caught": 208,
+          "recall": 0.2814614343707713,
+          "recall_ci95": [
+            0.2502316818857754,
+            0.3149515281013875
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "dev-00000",
+          "type": "NAME",
+          "text": "LUDVIG MĄDRZAK"
+        },
+        {
+          "id": "dev-00000",
+          "type": "CITY",
+          "text": "Mongiardino"
+        },
+        {
+          "id": "dev-00000",
+          "type": "POSTCODE",
+          "text": "5743 PY"
+        },
+        {
+          "id": "dev-00000",
+          "type": "EMAIL",
+          "text": "amdrzak@corner.example"
+        },
+        {
+          "id": "dev-00000",
+          "type": "NAME",
+          "text": "Morena"
+        },
+        {
+          "id": "dev-00001",
+          "type": "STREET",
+          "text": "208a Dölensoy Loop"
+        },
+        {
+          "id": "dev-00001",
+          "type": "NAME",
+          "text": "Nurbanu"
+        },
+        {
+          "id": "dev-00001",
+          "type": "HOSPITAL",
+          "text": "Deborahland Community Hospital"
+        },
+        {
+          "id": "dev-00001",
+          "type": "EMAIL",
+          "text": "nurbanu.ahmadi@net.example"
+        },
+        {
+          "id": "dev-00001",
+          "type": "HOSPITAL",
+          "text": "Deborahland Community Hospital"
+        },
+        {
+          "id": "dev-00001",
+          "type": "CITY",
+          "text": "West Johnport"
+        },
+        {
+          "id": "dev-00002",
+          "type": "NAME",
+          "text": "Chandresh Frode Linschoten"
+        },
+        {
+          "id": "dev-00002",
+          "type": "HOSPITAL",
+          "text": "Middelburg General Hospital"
+        },
+        {
+          "id": "dev-00002",
+          "type": "NAME",
+          "text": "Chandresh"
+        },
+        {
+          "id": "dev-00002",
+          "type": "STREET",
+          "text": "Flat 19, 147 Valmuestræde"
+        },
+        {
+          "id": "dev-00002",
+          "type": "PHONE",
+          "text": "+44 07 6079 6211"
+        },
+        {
+          "id": "dev-00002",
+          "type": "STREET",
+          "text": "Flat 19, 147 Valmuestræde"
+        },
+        {
+          "id": "dev-00002",
+          "type": "NAME",
+          "text": "Chandresh"
+        },
+        {
+          "id": "dev-00002",
+          "type": "STREET",
+          "text": "Flat 19, 147 Valmuestræde"
+        },
+        {
+          "id": "dev-00002",
+          "type": "CITY",
+          "text": "Gudo Visconti"
+        },
+        {
+          "id": "dev-00003",
+          "type": "ID",
+          "text": "MRN-303355"
+        },
+        {
+          "id": "dev-00003",
+          "type": "STREET",
+          "text": "141 Gutknechtplatz"
+        },
+        {
+          "id": "dev-00003",
+          "type": "POSTCODE",
+          "text": "8048 BG"
+        },
+        {
+          "id": "dev-00003",
+          "type": "STREET",
+          "text": "141 Gutknechtplatz"
+        },
+        {
+          "id": "dev-00003",
+          "type": "STREET",
+          "text": "141 Gutknechtplatz"
+        },
+        {
+          "id": "dev-00003",
+          "type": "NAME",
+          "text": "Lefort, Lucca"
+        },
+        {
+          "id": "dev-00003",
+          "type": "HOSPITAL",
+          "text": "Sundsvall Hospital"
+        },
+        {
+          "id": "dev-00003",
+          "type": "HOSPITAL",
+          "text": "Sundsvall Hospital"
+        },
+        {
+          "id": "dev-00003",
+          "type": "HOSPITAL",
+          "text": "St Toribio's Medical Center"
+        },
+        {
+          "id": "dev-00003",
+          "type": "NAME",
+          "text": "Oviya Suominen"
+        },
+        {
+          "id": "dev-00003",
+          "type": "HOSPITAL",
+          "text": "Sundsvall Hospital"
+        },
+        {
+          "id": "dev-00004",
+          "type": "STREET",
+          "text": "Flat 29, 48 Ruane Street"
+        },
+        {
+          "id": "dev-00004",
+          "type": "HOSPITAL",
+          "text": "Szymula Medical Center"
+        },
+        {
+          "id": "dev-00004",
+          "type": "NAME",
+          "text": "Marianna Patoła"
+        },
+        {
+          "id": "dev-00005",
+          "type": "DATE",
+          "text": "25 August"
+        },
+        {
+          "id": "dev-00005",
+          "type": "HOSPITAL",
+          "text": "Słobodzian University Hospital"
+        },
+        {
+          "id": "dev-00005",
+          "type": "NAME",
+          "text": "Sollima, Laus"
+        },
+        {
+          "id": "dev-00005",
+          "type": "HOSPITAL",
+          "text": "Słobodzian University Hospital"
+        },
+        {
+          "id": "dev-00005",
+          "type": "HOSPITAL",
+          "text": "Dutt Children's Hospital"
+        },
+        {
+          "id": "dev-00006",
+          "type": "NAME",
+          "text": "JAROSLAVA ARO"
+        },
+        {
+          "id": "dev-00006",
+          "type": "HOSPITAL",
+          "text": "Giridih Medical Center"
+        },
+        {
+          "id": "dev-00006",
+          "type": "HOSPITAL",
+          "text": "Giridih Medical Center"
+        },
+        {
+          "id": "dev-00006",
+          "type": "HOSPITAL",
+          "text": "Barral General Hospital"
+        },
+        {
+          "id": "dev-00006",
+          "type": "PHONE",
+          "text": "400.992.4872"
+        },
+        {
+          "id": "dev-00006",
+          "type": "STREET",
+          "text": "Flat 13, 144 Haravapolku"
+        },
+        {
+          "id": "dev-00006",
+          "type": "PHONE",
+          "text": "400.992.4872"
+        },
+        {
+          "id": "dev-00007",
+          "type": "ID",
+          "text": "TJF760316028"
+        },
+        {
+          "id": "dev-00007",
+          "type": "STREET",
+          "text": "62b Acceso de Débora Criado"
+        },
+        {
+          "id": "dev-00007",
+          "type": "STREET",
+          "text": "62b Acceso de Débora Criado"
+        },
+        {
+          "id": "dev-00007",
+          "type": "EMAIL",
+          "text": "palumbo.a@home.example"
+        },
+        {
+          "id": "dev-00008",
+          "type": "NAME",
+          "text": "A. Friberg"
+        },
+        {
+          "id": "dev-00008",
+          "type": "ID",
+          "text": "2300 6531"
+        },
+        {
+          "id": "dev-00008",
+          "type": "EMAIL",
+          "text": "adweta58@telemail.example"
+        },
+        {
+          "id": "dev-00008",
+          "type": "STREET",
+          "text": "Tompad 223"
+        },
+        {
+          "id": "dev-00008",
+          "type": "CITY",
+          "text": "Vargınville"
+        },
+        {
+          "id": "dev-00008",
+          "type": "STREET",
+          "text": "Tompad 223"
+        },
+        {
+          "id": "dev-00009",
+          "type": "ID",
+          "text": "MRN-951235"
+        },
+        {
+          "id": "dev-00009",
+          "type": "PHONE",
+          "text": "+44 66 7734 2544"
+        },
+        {
+          "id": "dev-00009",
+          "type": "HOSPITAL",
+          "text": "St Georg's Hospital"
+        },
+        {
+          "id": "dev-00009",
+          "type": "ID",
+          "text": "MRN-951235"
+        }
+      ]
+    },
+    "gliner_at_0.5": {
+      "overall": {
+        "gold": 9035,
+        "caught": 6547,
+        "missed": 2488,
+        "recall": 0.7246264526840066,
+        "recall_ci95": [
+          0.7153213745501006,
+          0.7337405937445975
+        ],
+        "predicted": 6418,
+        "precision": 0.9951698348395138,
+        "f2": 0.766290671753475,
+        "notes_with_any_miss": 492,
+        "notes": 500,
+        "non_identifier_words": 29694,
+        "non_identifier_words_replaced": 1015,
+        "over_redaction_rate": 0.03418198962753418
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 2960,
+          "caught": 1754,
+          "recall": 0.5925675675675676,
+          "recall_ci95": [
+            0.5747572813096782,
+            0.6101378898762584
+          ],
+          "caught_with_right_type": 1753,
+          "predicted": 1778,
+          "precision": 0.9938132733408324
+        },
+        "DATE": {
+          "gold": 1258,
+          "caught": 964,
+          "recall": 0.766295707472178,
+          "recall_ci95": [
+            0.7421210073209095,
+            0.7888489654553883
+          ],
+          "caught_with_right_type": 964,
+          "predicted": 964,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 703,
+          "caught": 678,
+          "recall": 0.9644381223328592,
+          "recall_ci95": [
+            0.9480296926004658,
+            0.9757982201879157
+          ],
+          "caught_with_right_type": 678,
+          "predicted": 678,
+          "precision": 1.0
+        },
+        "ID": {
+          "gold": 727,
+          "caught": 466,
+          "recall": 0.640990371389271,
+          "recall_ci95": [
+            0.6054618810807324,
+            0.6750366564956727
+          ],
+          "caught_with_right_type": 455,
+          "predicted": 458,
+          "precision": 1.0
+        },
+        "PHONE": {
+          "gold": 662,
+          "caught": 645,
+          "recall": 0.974320241691843,
+          "recall_ci95": [
+            0.9592611032501237,
+            0.9839061605555623
+          ],
+          "caught_with_right_type": 644,
+          "predicted": 655,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 158,
+          "caught": 158,
+          "recall": 1.0,
+          "recall_ci95": [
+            0.9762632104477463,
+            0.9999999999999999
+          ],
+          "caught_with_right_type": 158,
+          "predicted": 158,
+          "precision": 1.0
+        },
+        "STREET": {
+          "gold": 598,
+          "caught": 358,
+          "recall": 0.5986622073578596,
+          "recall_ci95": [
+            0.5588657312710343,
+            0.6371991469294755
+          ],
+          "caught_with_right_type": 358,
+          "predicted": 358,
+          "precision": 1.0
+        },
+        "CITY": {
+          "gold": 1134,
+          "caught": 748,
+          "recall": 0.6596119929453262,
+          "recall_ci95": [
+            0.6315352769606888,
+            0.6866109395249802
+          ],
+          "caught_with_right_type": 533,
+          "predicted": 533,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 96,
+          "caught": 55,
+          "recall": 0.5729166666666666,
+          "recall_ci95": [
+            0.47304132562163337,
+            0.6671807862034976
+          ],
+          "caught_with_right_type": 2,
+          "predicted": 2,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 739,
+          "caught": 721,
+          "recall": 0.9756427604871448,
+          "recall_ci95": [
+            0.9618275511651959,
+            0.9845384035686264
+          ],
+          "caught_with_right_type": 721,
+          "predicted": 834,
+          "precision": 0.9760191846522782
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "dev-00000",
+          "type": "ID",
+          "text": "080 903 1567"
+        },
+        {
+          "id": "dev-00000",
+          "type": "CITY",
+          "text": "Mongiardino"
+        },
+        {
+          "id": "dev-00000",
+          "type": "NAME",
+          "text": "Mądrzak"
+        },
+        {
+          "id": "dev-00000",
+          "type": "NAME",
+          "text": "Morena"
+        },
+        {
+          "id": "dev-00001",
+          "type": "DATE",
+          "text": "01/05/17"
+        },
+        {
+          "id": "dev-00001",
+          "type": "NAME",
+          "text": "Rostislav"
+        },
+        {
+          "id": "dev-00001",
+          "type": "STREET",
+          "text": "208a Dölensoy Loop"
+        },
+        {
+          "id": "dev-00001",
+          "type": "CITY",
+          "text": "West Johnport"
+        },
+        {
+          "id": "dev-00001",
+          "type": "NAME",
+          "text": "Nurbanu"
+        },
+        {
+          "id": "dev-00001",
+          "type": "DATE",
+          "text": "December 12, 2016"
+        },
+        {
+          "id": "dev-00001",
+          "type": "DATE",
+          "text": "2017-01-05"
+        },
+        {
+          "id": "dev-00001",
+          "type": "CITY",
+          "text": "West Johnport"
+        },
+        {
+          "id": "dev-00001",
+          "type": "NAME",
+          "text": "Ahmadi, Rostislav"
+        },
+        {
+          "id": "dev-00002",
+          "type": "NAME",
+          "text": "Chandresh"
+        },
+        {
+          "id": "dev-00002",
+          "type": "NAME",
+          "text": "Chandresh"
+        },
+        {
+          "id": "dev-00003",
+          "type": "STREET",
+          "text": "141 Gutknechtplatz"
+        },
+        {
+          "id": "dev-00003",
+          "type": "CITY",
+          "text": "Henry Ville"
+        },
+        {
+          "id": "dev-00003",
+          "type": "POSTCODE",
+          "text": "8048 BG"
+        },
+        {
+          "id": "dev-00003",
+          "type": "NAME",
+          "text": "Lucca"
+        },
+        {
+          "id": "dev-00003",
+          "type": "STREET",
+          "text": "141 Gutknechtplatz"
+        },
+        {
+          "id": "dev-00003",
+          "type": "NAME",
+          "text": "Lucca"
+        },
+        {
+          "id": "dev-00003",
+          "type": "STREET",
+          "text": "141 Gutknechtplatz"
+        },
+        {
+          "id": "dev-00003",
+          "type": "CITY",
+          "text": "Henry Ville"
+        },
+        {
+          "id": "dev-00003",
+          "type": "NAME",
+          "text": "Lefort, Lucca"
+        },
+        {
+          "id": "dev-00003",
+          "type": "NAME",
+          "text": "Lucca"
+        },
+        {
+          "id": "dev-00003",
+          "type": "CITY",
+          "text": "Henry Ville"
+        },
+        {
+          "id": "dev-00003",
+          "type": "NAME",
+          "text": "Lefort"
+        },
+        {
+          "id": "dev-00003",
+          "type": "DATE",
+          "text": "26 November"
+        },
+        {
+          "id": "dev-00003",
+          "type": "CITY",
+          "text": "Henry Ville"
+        },
+        {
+          "id": "dev-00004",
+          "type": "ID",
+          "text": "Z6678886"
+        },
+        {
+          "id": "dev-00004",
+          "type": "NAME",
+          "text": "Leonore"
+        },
+        {
+          "id": "dev-00005",
+          "type": "DATE",
+          "text": "25 August"
+        },
+        {
+          "id": "dev-00005",
+          "type": "NAME",
+          "text": "Sollima"
+        },
+        {
+          "id": "dev-00005",
+          "type": "NAME",
+          "text": "Sollima, Laus"
+        },
+        {
+          "id": "dev-00005",
+          "type": "NAME",
+          "text": "Sollima"
+        },
+        {
+          "id": "dev-00005",
+          "type": "CITY",
+          "text": "Robbinsburgh"
+        },
+        {
+          "id": "dev-00006",
+          "type": "DATE",
+          "text": "17-Aug-2017"
+        },
+        {
+          "id": "dev-00006",
+          "type": "NAME",
+          "text": "JAROSLAVA ARO"
+        },
+        {
+          "id": "dev-00006",
+          "type": "DATE",
+          "text": "22 February"
+        },
+        {
+          "id": "dev-00006",
+          "type": "NAME",
+          "text": "J. Aro"
+        },
+        {
+          "id": "dev-00006",
+          "type": "CITY",
+          "text": "Port Basriyeburgh"
+        },
+        {
+          "id": "dev-00006",
+          "type": "DATE",
+          "text": "Nov 1"
+        },
+        {
+          "id": "dev-00006",
+          "type": "CITY",
+          "text": "Port Basriyeburgh"
+        },
+        {
+          "id": "dev-00006",
+          "type": "NAME",
+          "text": "Jaroslava"
+        },
+        {
+          "id": "dev-00006",
+          "type": "DATE",
+          "text": "Aug 19"
+        },
+        {
+          "id": "dev-00007",
+          "type": "NAME",
+          "text": "Ane"
+        },
+        {
+          "id": "dev-00007",
+          "type": "STREET",
+          "text": "62b Acceso de Débora Criado"
+        },
+        {
+          "id": "dev-00007",
+          "type": "STREET",
+          "text": "62b Acceso de Débora Criado"
+        },
+        {
+          "id": "dev-00007",
+          "type": "NAME",
+          "text": "Palumbo, Ane"
+        },
+        {
+          "id": "dev-00008",
+          "type": "NAME",
+          "text": "A. Friberg"
+        },
+        {
+          "id": "dev-00008",
+          "type": "STREET",
+          "text": "Tompad 223"
+        },
+        {
+          "id": "dev-00008",
+          "type": "NAME",
+          "text": "Adweta"
+        },
+        {
+          "id": "dev-00008",
+          "type": "STREET",
+          "text": "Tompad 223"
+        },
+        {
+          "id": "dev-00009",
+          "type": "DATE",
+          "text": "21 Apr 2016"
+        },
+        {
+          "id": "dev-00009",
+          "type": "NAME",
+          "text": "Murialdo, Pepe"
+        },
+        {
+          "id": "dev-00009",
+          "type": "NAME",
+          "text": "Pepe"
+        },
+        {
+          "id": "dev-00009",
+          "type": "NAME",
+          "text": "Pia"
+        },
+        {
+          "id": "dev-00010",
+          "type": "CITY",
+          "text": "Padasjoki"
+        },
+        {
+          "id": "dev-00010",
+          "type": "NAME",
+          "text": "Özertem"
+        },
+        {
+          "id": "dev-00010",
+          "type": "NAME",
+          "text": "Kluczyk"
+        }
+      ]
+    },
+    "seconds": {
+      "presidio": 8.2,
+      "gliner": 52.8
+    }
+  },
+  "test": {
+    "presidio_default": {
+      "overall": {
+        "gold": 18413,
+        "caught": 13278,
+        "missed": 5135,
+        "recall": 0.7211209471569,
+        "recall_ci95": [
+          0.7145978587639235,
+          0.7275517875684856
+        ],
+        "predicted": 16175,
+        "precision": 0.9706336939721792,
+        "f2": 0.7602048576696782,
+        "notes_with_any_miss": 997,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 2779,
+        "over_redaction_rate": 0.050128975233147535
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 6320,
+          "recall": 0.800709489421006,
+          "recall_ci95": [
+            0.7917512932795532,
+            0.8093751114845995
+          ],
+          "caught_with_right_type": 6188,
+          "predicted": 7432,
+          "precision": 0.9965016146393972
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2642,
+          "recall": 0.9378771742988995,
+          "recall_ci95": [
+            0.9283532128145617,
+            0.9462084782779121
+          ],
+          "caught_with_right_type": 2641,
+          "predicted": 4664,
+          "precision": 0.9037307032590052
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 716,
+          "recall": 0.8453364817001181,
+          "recall_ci95": [
+            0.819430969334911,
+            0.8681235649050699
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 692,
+          "recall": 0.6865079365079365,
+          "recall_ci95": [
+            0.6572062171007506,
+            0.714393448301423
+          ],
+          "caught_with_right_type": 570,
+          "predicted": 1369,
+          "precision": 1.0
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1492,
+          "recall": 0.7840252233315818,
+          "recall_ci95": [
+            0.7649742211139903,
+            0.801931808206956
+          ],
+          "caught_with_right_type": 1448,
+          "predicted": 1701,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 9,
+          "recall": 0.02694610778443114,
+          "recall_ci95": [
+            0.014239778631431315,
+            0.05041063742153552
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 86,
+          "recall": 0.09523809523809523,
+          "recall_ci95": [
+            0.07777028019119388,
+            0.11613524862442286
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1177,
+          "recall": 0.618172268907563,
+          "recall_ci95": [
+            0.5961321715287039,
+            0.639736466622388
+          ],
+          "caught_with_right_type": 559,
+          "predicted": 1009,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 66,
+          "recall": 0.18591549295774648,
+          "recall_ci95": [
+            0.14888484562834065,
+            0.2296710408686542
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 78,
+          "recall": 0.17371937639198218,
+          "recall_ci95": [
+            0.14148210107925993,
+            0.21149253729318637
+          ],
+          "caught_with_right_type": 0,
+          "predicted": 0,
+          "precision": null
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00000",
+          "type": "ID",
+          "text": "1835 6162"
+        },
+        {
+          "id": "test-00000",
+          "type": "PHONE",
+          "text": "+1 542 752 0153"
+        },
+        {
+          "id": "test-00000",
+          "type": "PHONE",
+          "text": "+1 542 752 0153"
+        },
+        {
+          "id": "test-00000",
+          "type": "PHONE",
+          "text": "+1 542 752 0153"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "HOSPITAL",
+          "text": "Gonçalves do Oeste General Hospital"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Holger"
+        },
+        {
+          "id": "test-00002",
+          "type": "ID",
+          "text": "MRN-039102"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "POSTCODE",
+          "text": "T54 5GS"
+        },
+        {
+          "id": "test-00002",
+          "type": "CITY",
+          "text": "Tobyside"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00003",
+          "type": "EMAIL",
+          "text": "fracci.j@mail.example"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "VALTTERI GIRSCHNER"
+        },
+        {
+          "id": "test-00004",
+          "type": "DATE",
+          "text": "Oct 28"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Berthold"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "BERTHOLD GIRSCHNER"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "CITY",
+          "text": "Zaragoza"
+        },
+        {
+          "id": "test-00004",
+          "type": "POSTCODE",
+          "text": "0817 SF"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "EMAIL",
+          "text": "berthold.girschner@lettermail.example"
+        },
+        {
+          "id": "test-00005",
+          "type": "PHONE",
+          "text": "(000) 765-5660"
+        },
+        {
+          "id": "test-00005",
+          "type": "EMAIL",
+          "text": "stephen.morgagni@freemail.example"
+        },
+        {
+          "id": "test-00005",
+          "type": "HOSPITAL",
+          "text": "St Karataş's Medical Center"
+        },
+        {
+          "id": "test-00005",
+          "type": "PHONE",
+          "text": "(000) 765-5660"
+        },
+        {
+          "id": "test-00006",
+          "type": "ID",
+          "text": "NO 83 04 99 H"
+        },
+        {
+          "id": "test-00006",
+          "type": "NAME",
+          "text": "ADELARDO FRANKE"
+        },
+        {
+          "id": "test-00006",
+          "type": "HOSPITAL",
+          "text": "St Romeo's Infirmary"
+        },
+        {
+          "id": "test-00006",
+          "type": "HOSPITAL",
+          "text": "St Romeo's Infirmary"
+        },
+        {
+          "id": "test-00007",
+          "type": "STREET",
+          "text": "29a Bora Nagar"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "C. Schleich"
+        },
+        {
+          "id": "test-00007",
+          "type": "STREET",
+          "text": "29a Bora Nagar"
+        },
+        {
+          "id": "test-00007",
+          "type": "POSTCODE",
+          "text": "K13 1EW"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Ada Conlan"
+        },
+        {
+          "id": "test-00008",
+          "type": "STREET",
+          "text": "49b Avenida Heliodoro Tomás"
+        },
+        {
+          "id": "test-00008",
+          "type": "AGE",
+          "text": "2"
+        },
+        {
+          "id": "test-00009",
+          "type": "AGE",
+          "text": "101"
+        },
+        {
+          "id": "test-00009",
+          "type": "ID",
+          "text": "13-190-243"
+        },
+        {
+          "id": "test-00009",
+          "type": "ID",
+          "text": "LQX111859415"
+        },
+        {
+          "id": "test-00009",
+          "type": "NAME",
+          "text": "Abbi"
+        },
+        {
+          "id": "test-00009",
+          "type": "STREET",
+          "text": "157 Zahfer Inlet"
+        },
+        {
+          "id": "test-00009",
+          "type": "STREET",
+          "text": "157 Zahfer Inlet"
+        },
+        {
+          "id": "test-00009",
+          "type": "CITY",
+          "text": "Pontevedra"
+        },
+        {
+          "id": "test-00009",
+          "type": "POSTCODE",
+          "text": "23661"
+        },
+        {
+          "id": "test-00009",
+          "type": "EMAIL",
+          "text": "tine.beran@privatemail.example"
+        },
+        {
+          "id": "test-00009",
+          "type": "HOSPITAL",
+          "text": "Labado Memorial Hospital"
+        },
+        {
+          "id": "test-00010",
+          "type": "NAME",
+          "text": "Griffin, Taşar"
+        },
+        {
+          "id": "test-00010",
+          "type": "ID",
+          "text": "26-025-915"
+        },
+        {
+          "id": "test-00010",
+          "type": "ID",
+          "text": "AY 87 95 97 K"
+        },
+        {
+          "id": "test-00010",
+          "type": "STREET",
+          "text": "Flat 27, 151 Arslan Station"
+        },
+        {
+          "id": "test-00010",
+          "type": "POSTCODE",
+          "text": "WL5 2NM"
+        },
+        {
+          "id": "test-00010",
+          "type": "CITY",
+          "text": "Jílové"
+        },
+        {
+          "id": "test-00010",
+          "type": "NAME",
+          "text": "Taşar"
+        }
+      ]
+    },
+    "gliner_at_0.5": {
+      "overall": {
+        "gold": 18413,
+        "caught": 12431,
+        "missed": 5982,
+        "recall": 0.6751208385379894,
+        "recall_ci95": [
+          0.6683202644096787,
+          0.6818483551651348
+        ],
+        "predicted": 11729,
+        "precision": 0.9887458436354335,
+        "f2": 0.7208508624605031,
+        "notes_with_any_miss": 991,
+        "notes": 1000,
+        "non_identifier_words": 55437,
+        "non_identifier_words_replaced": 2114,
+        "over_redaction_rate": 0.038133376625719285
+      },
+      "per_type": {
+        "NAME": {
+          "gold": 7893,
+          "caught": 4565,
+          "recall": 0.5783605726593184,
+          "recall_ci95": [
+            0.5674305945057773,
+            0.589214310211572
+          ],
+          "caught_with_right_type": 4554,
+          "predicted": 4207,
+          "precision": 1.0
+        },
+        "DATE": {
+          "gold": 2817,
+          "caught": 2240,
+          "recall": 0.7951721689740859,
+          "recall_ci95": [
+            0.7798714316968628,
+            0.8096689380991585
+          ],
+          "caught_with_right_type": 2240,
+          "predicted": 2240,
+          "precision": 1.0
+        },
+        "AGE": {
+          "gold": 847,
+          "caught": 834,
+          "recall": 0.9846517119244392,
+          "recall_ci95": [
+            0.9739181213775553,
+            0.9910088403506913
+          ],
+          "caught_with_right_type": 834,
+          "predicted": 835,
+          "precision": 0.9988023952095808
+        },
+        "ID": {
+          "gold": 1008,
+          "caught": 633,
+          "recall": 0.6279761904761905,
+          "recall_ci95": [
+            0.5977041484636267,
+            0.6572764730091414
+          ],
+          "caught_with_right_type": 632,
+          "predicted": 649,
+          "precision": 0.9938366718027735
+        },
+        "PHONE": {
+          "gold": 1903,
+          "caught": 1691,
+          "recall": 0.8885969521807672,
+          "recall_ci95": [
+            0.8736702716657957,
+            0.9019578665078208
+          ],
+          "caught_with_right_type": 1682,
+          "predicted": 1686,
+          "precision": 1.0
+        },
+        "EMAIL": {
+          "gold": 334,
+          "caught": 322,
+          "recall": 0.9640718562874252,
+          "recall_ci95": [
+            0.9382593712463715,
+            0.9793304104738197
+          ],
+          "caught_with_right_type": 322,
+          "predicted": 330,
+          "precision": 1.0
+        },
+        "STREET": {
+          "gold": 903,
+          "caught": 413,
+          "recall": 0.4573643410852713,
+          "recall_ci95": [
+            0.42511977516862304,
+            0.4899701368954021
+          ],
+          "caught_with_right_type": 396,
+          "predicted": 397,
+          "precision": 1.0
+        },
+        "CITY": {
+          "gold": 1904,
+          "caught": 1154,
+          "recall": 0.6060924369747899,
+          "recall_ci95": [
+            0.5839521692396767,
+            0.6278054525670811
+          ],
+          "caught_with_right_type": 701,
+          "predicted": 703,
+          "precision": 1.0
+        },
+        "POSTCODE": {
+          "gold": 355,
+          "caught": 163,
+          "recall": 0.4591549295774648,
+          "recall_ci95": [
+            0.4080294147051671,
+            0.5111549830904063
+          ],
+          "caught_with_right_type": 9,
+          "predicted": 10,
+          "precision": 1.0
+        },
+        "HOSPITAL": {
+          "gold": 449,
+          "caught": 416,
+          "recall": 0.9265033407572383,
+          "recall_ci95": [
+            0.8985795823924368,
+            0.9471907708613277
+          ],
+          "caught_with_right_type": 416,
+          "predicted": 672,
+          "precision": 0.8110119047619048
+        }
+      },
+      "missed_examples": [
+        {
+          "id": "test-00000",
+          "type": "CITY",
+          "text": "Bjert"
+        },
+        {
+          "id": "test-00000",
+          "type": "CITY",
+          "text": "Bjert"
+        },
+        {
+          "id": "test-00001",
+          "type": "ID",
+          "text": "73624160"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Harloff"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Xalak"
+        },
+        {
+          "id": "test-00001",
+          "type": "NAME",
+          "text": "Özpınar"
+        },
+        {
+          "id": "test-00001",
+          "type": "PHONE",
+          "text": "(517) 922-2077"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Kraus"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Holger"
+        },
+        {
+          "id": "test-00002",
+          "type": "ID",
+          "text": "MRN-039102"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "STREET",
+          "text": "164 C. de Blanca Plana"
+        },
+        {
+          "id": "test-00002",
+          "type": "POSTCODE",
+          "text": "T54 5GS"
+        },
+        {
+          "id": "test-00002",
+          "type": "NAME",
+          "text": "Holger"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Petersen"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Jim"
+        },
+        {
+          "id": "test-00003",
+          "type": "STREET",
+          "text": "Briansingel 157"
+        },
+        {
+          "id": "test-00003",
+          "type": "CITY",
+          "text": "Amandatown"
+        },
+        {
+          "id": "test-00003",
+          "type": "NAME",
+          "text": "Hamza"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "CITY",
+          "text": "Zaragoza"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Girschner"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Berthold"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "POSTCODE",
+          "text": "0817 SF"
+        },
+        {
+          "id": "test-00004",
+          "type": "STREET",
+          "text": "Flat 15, 140 Linda Burg"
+        },
+        {
+          "id": "test-00004",
+          "type": "CITY",
+          "text": "Zaragoza"
+        },
+        {
+          "id": "test-00004",
+          "type": "NAME",
+          "text": "Berthold"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Capuana"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Arie"
+        },
+        {
+          "id": "test-00005",
+          "type": "ID",
+          "text": "93094951"
+        },
+        {
+          "id": "test-00005",
+          "type": "DATE",
+          "text": "23 April"
+        },
+        {
+          "id": "test-00005",
+          "type": "CITY",
+          "text": "East Yücelen"
+        },
+        {
+          "id": "test-00005",
+          "type": "DATE",
+          "text": "2022-03-02"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Morgagni, Stephen"
+        },
+        {
+          "id": "test-00005",
+          "type": "NAME",
+          "text": "Arie"
+        },
+        {
+          "id": "test-00005",
+          "type": "DATE",
+          "text": "Mar 24"
+        },
+        {
+          "id": "test-00006",
+          "type": "NAME",
+          "text": "Franke"
+        },
+        {
+          "id": "test-00007",
+          "type": "DATE",
+          "text": "2023-01-03"
+        },
+        {
+          "id": "test-00007",
+          "type": "STREET",
+          "text": "29a Bora Nagar"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Schleich"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Concha"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Nikodem"
+        },
+        {
+          "id": "test-00007",
+          "type": "PHONE",
+          "text": "07317 820958"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Concha"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "C. Schleich"
+        },
+        {
+          "id": "test-00007",
+          "type": "STREET",
+          "text": "29a Bora Nagar"
+        },
+        {
+          "id": "test-00007",
+          "type": "POSTCODE",
+          "text": "K13 1EW"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Nikodem"
+        },
+        {
+          "id": "test-00007",
+          "type": "NAME",
+          "text": "Schleich"
+        },
+        {
+          "id": "test-00008",
+          "type": "NAME",
+          "text": "Tammy"
+        },
+        {
+          "id": "test-00008",
+          "type": "CITY",
+          "text": "Rhiannon Ville"
+        },
+        {
+          "id": "test-00008",
+          "type": "CITY",
+          "text": "Rhiannon Ville"
+        },
+        {
+          "id": "test-00008",
+          "type": "CITY",
+          "text": "Rhiannon Ville"
+        },
+        {
+          "id": "test-00008",
+          "type": "NAME",
+          "text": "Havlíčková"
+        },
+        {
+          "id": "test-00008",
+          "type": "DATE",
+          "text": "August 8, 2021"
+        }
+      ]
+    },
+    "seconds": {
+      "presidio": 21.7,
+      "gliner": 215.9
+    }
+  }
+}

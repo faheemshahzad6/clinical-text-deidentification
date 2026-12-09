@@ -1,0 +1,34 @@
+{
+  "model": "answerdotai/ModernBERT-base",
+  "labels": [
+    "O",
+    "NAME",
+    "DATE",
+    "AGE",
+    "ID",
+    "PHONE",
+    "EMAIL",
+    "STREET",
+    "CITY",
+    "POSTCODE",
+    "HOSPITAL"
+  ],
+  "train_notes": 3000,
+  "train_windows": 3003,
+  "epochs": 3,
+  "learning_rate": 5e-05,
+  "batch_size": 16,
+  "steps": 564,
+  "max_window_tokens": 256,
+  "seed": 13,
+  "device": "mps",
+  "train_seconds": 2135.0,
+  "predict_seconds": {
+    "dev": 127.1,
+    "test": 196.4
+  },
+  "final_loss_last_50_steps": 6e-05,
+  "peak_process_memory_gb": 1.12,
+  "mps_driver_memory_at_end_gb": 18.24,
+  "note": "machine shared with other jobs; times are indicative only"
+}

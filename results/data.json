@@ -1,0 +1,104 @@
+{
+  "seed": 13,
+  "template_seed": 1235,
+  "split_sizes": {
+    "train": 3000,
+    "dev": 500,
+    "test": 1000
+  },
+  "templates_per_split": {
+    "header": {
+      "train": 15,
+      "dev": 5,
+      "test": 5
+    },
+    "body": {
+      "train": 45,
+      "dev": 15,
+      "test": 15
+    },
+    "filler": {
+      "train": 21,
+      "dev": 7,
+      "test": 8
+    }
+  },
+  "value_pool_sizes": {
+    "train": {
+      "city": 1982,
+      "domain": 12,
+      "first": 2323,
+      "last": 2593,
+      "street": 2423
+    },
+    "dev": {
+      "city": 661,
+      "domain": 4,
+      "first": 774,
+      "last": 864,
+      "street": 808
+    },
+    "test": {
+      "city": 661,
+      "domain": 4,
+      "first": 775,
+      "last": 865,
+      "street": 808
+    }
+  },
+  "train_test_value_overlap": {
+    "city": 0,
+    "domain": 0,
+    "first": 0,
+    "last": 0,
+    "street": 0
+  },
+  "identifiers_per_split": {
+    "train": {
+      "NAME": 18811,
+      "DATE": 11416,
+      "AGE": 1882,
+      "ID": 3366,
+      "PHONE": 1187,
+      "EMAIL": 640,
+      "STREET": 1721,
+      "CITY": 3715,
+      "POSTCODE": 867,
+      "HOSPITAL": 4466
+    },
+    "dev": {
+      "NAME": 2960,
+      "DATE": 1258,
+      "AGE": 703,
+      "ID": 727,
+      "PHONE": 662,
+      "EMAIL": 158,
+      "STREET": 598,
+      "CITY": 1134,
+      "POSTCODE": 96,
+      "HOSPITAL": 739
+    },
+    "test": {
+      "NAME": 7893,
+      "DATE": 2817,
+      "AGE": 847,
+      "ID": 1008,
+      "PHONE": 1903,
+      "EMAIL": 334,
+      "STREET": 903,
+      "CITY": 1904,
+      "POSTCODE": 355,
+      "HOSPITAL": 449
+    }
+  },
+  "identifiers_total": {
+    "train": 48071,
+    "dev": 9035,
+    "test": 18413
+  },
+  "mean_characters_per_note": {
+    "train": 565.0,
+    "dev": 559.6,
+    "test": 557.2
+  }
+}
