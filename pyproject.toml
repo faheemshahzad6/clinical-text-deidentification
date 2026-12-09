@@ -1,19 +1,20 @@
 [project]
 name = "clinical-text-deidentification"
-version = "0.0.0"
-description = "Clinical text de-identification: placeholder, nothing run yet."
+version = "0.1.0"
+description = "A small token-classification model plus fixed-shape rules that find and replace identifiers in clinical notes, measured on synthetic notes."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.12"
-# Planned dependencies. Not yet locked: versions will be pinned when the first stage runs.
+requires-python = ">=3.12,<3.13"
 dependencies = [
-    "presidio-analyzer",
-    "presidio-anonymizer",
-    "gliner",
-    "transformers",
-    "torch",
-    "faker",
-    "pytest",
+    "en-core-web-lg",
+    "faker==40.69.0",
+    "gliner==0.2.30",
+    "numpy==2.4.6",
+    "presidio-analyzer==2.2.366",
+    "protobuf==7.36.2",
+    "sentencepiece==0.2.3",
+    "torch==2.15.0",
+    "transformers==5.22.2",
 ]
 
 [build-system]
@@ -22,3 +23,18 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/clinical_text_deidentification"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv.sources]
+en-core-web-lg = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl" }
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
