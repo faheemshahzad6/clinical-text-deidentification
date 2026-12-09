@@ -75,7 +75,7 @@ Four ways of finding identifiers are compared on the same notes:
 
 The fixed-shape rules are also combined with each model. Rules are exact for identifiers with a known shape, and a model handles names and places in running text, where lists fail as soon as a name is new.
 
-Each model gives a score per word or phrase. The threshold above which it counts as an identifier was chosen on the 500 development notes by the F2 score, which weighs catching identifiers four times as much as avoiding false alarms, because a missed name is a leak and a wrongly replaced word is a small loss. The test set was scored once, after the thresholds were fixed.
+Each model gives a score per word or phrase. The threshold above which it counts as an identifier was chosen on the 500 development notes by the F2 score, which weighs catching identifiers four times as much as avoiding false alarms, because a missed name is a leak and a wrongly replaced word is a small loss. No setting was chosen on the test notes.
 
 Found identifiers are replaced with realistic stand-ins rather than black boxes. Within one patient the same original text always gets the same stand-in, and every date of that patient moves by the same number of days, so the time between visits is kept. Here each note is treated as one patient. `results/review_sample.json` holds 10 random test notes before and after replacement, the kind of sample a person would check before a batch is released.
 
